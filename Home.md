@@ -9,3 +9,33 @@ This is the robot I bought from BangGood.com https://www.banggood.com/DIY-Smart-
 ![BangGood Self-balancing Robot](https://img.staticbg.com/thumb/large/oaupload/banggood/images/FD/41/b2b40ecb-4d1a-46e1-8bbf-5d68e0ad5179.jpg.webp)
 
 The robot will first be assemble and tested as it was shipped.  Then it will get the NVIDIA Jetson Nano and a Raspberry Pi camera. The code from NVIDIA's JetBot will be used as much as possible.  The software for the self balancing will need to be added to the JetBot library.
+
+Description:
+* Product: Self-balancing RC Robot Car
+* Materials: Metal+Acrylic+Electronic Components
+* Battery: 11.1V 1900mAh Lipo Batteries(included)
+* Charger: B3 10W Smart Battery Charger
+* Clamping Angle: 18°(max)
+* Motor: 7-12V
+* Power: 4.32W
+* Stall Current: 2.8A
+* Stall Torque: 10kgf.cm
+* Rated Current: 360mA
+* Rated Torque: 1.0kgf.cm
+* No-load Speed: 330rpm
+* Reduction Ratio: 1:30
+* Output Shaft: 6mm
+ 
+Features:
+* - DIY design, free to assemble.
+* - STEAM educational kit, Helps to develop logic thinking and operating abilities.
+* - With suspension system, can move in rough groud.
+* - Support bluetooth APP control
+ 
+Package:
+* 1* Robot Car
+* 1* Battery
+* 1* Charger
+* 1* USB Wire
+* 1* bluetooth Module
+![Robot's Components](https://img.staticbg.com/thumb/large/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg.webp)
