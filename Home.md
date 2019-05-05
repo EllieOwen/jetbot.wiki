@@ -9,8 +9,6 @@ The robot will first be assemble and tested as it was shipped.  Then it will get
 
 This is the robot I bought from BangGood.com https://www.banggood.com/DIY-Smart-RC-Robot-Car-Self-balancing-Car-APP-Control-Compitable-With-Arduino-p-1427016.html?utm_design=41&utm_source=emarsys&utm_medium=Shipoutinform171129&utm_campaign=trigger-emarsys&utm_content=Winna&sc_src=email_2671705&sc_eh=baaf08149f00f9ea1&sc_llid=12393951&sc_lid=104858042&sc_uid=ALdPQMSVJ1&cur_warehouse=CN
 
-Here is a video of someone building a robot similar to the BangGood model from scratch.
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K2erYf9mqpE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 ![BangGood Self-balancing Robot](https://img.staticbg.com/thumb/large/oaupload/banggood/images/FD/41/b2b40ecb-4d1a-46e1-8bbf-5d68e0ad5179.jpg.webp)
 
 Description:
