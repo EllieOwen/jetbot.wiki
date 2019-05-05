@@ -42,5 +42,6 @@ Package:
 
 <img src="https://img.staticbg.com/images/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg" alt=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino">
 
-Here is someone building a self-balancing robot.
+Here are some people building self-balancing robots.
 https://www.youtube.com/watch?v=K2erYf9mqpE&t=64s
+https://www.youtube.com/watch?v=I6z26LVu5y0
