@@ -41,4 +41,6 @@ Package:
 * 1* Charger
 * 1* USB Wire
 * 1* bluetooth Module
-![Robot's Components](https://img.staticbg.com/thumb/large/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg.webp)
+
+Here is someone building a self-balancing robot.
+<iframe width="560" height="315" src="https://www.youtube.com/embed/K2erYf9mqpE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
