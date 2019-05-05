@@ -43,4 +43,5 @@ Package:
 * 1* bluetooth Module
 
 Here is someone building a self-balancing robot.
+https://www.youtube.com/watch?v=K2erYf9mqpE&t=64s
 <iframe width="560" height="315" src="https://www.youtube.com/embed/K2erYf9mqpE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
