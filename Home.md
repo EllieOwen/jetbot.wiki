@@ -9,6 +9,8 @@ The robot will first be assemble and tested as it was shipped.  Then it will get
 
 This is the robot I bought from BangGood.com https://www.banggood.com/DIY-Smart-RC-Robot-Car-Self-balancing-Car-APP-Control-Compitable-With-Arduino-p-1427016.html?utm_design=41&utm_source=emarsys&utm_medium=Shipoutinform171129&utm_campaign=trigger-emarsys&utm_content=Winna&sc_src=email_2671705&sc_eh=baaf08149f00f9ea1&sc_llid=12393951&sc_lid=104858042&sc_uid=ALdPQMSVJ1&cur_warehouse=CN
 
+<img title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" alt="" class="swiper-lazy swiper-lazy-loaded" src="https://img.staticbg.com/thumb/large/oaupload/banggood/images/FD/41/b2b40ecb-4d1a-46e1-8bbf-5d68e0ad5179.jpg.webp">
+
 Description:
 * Product: Self-balancing RC Robot Car
 * Materials: Metal+Acrylic+Electronic Components
@@ -37,6 +39,8 @@ Package:
 * 1* Charger
 * 1* USB Wire
 * 1* bluetooth Module
+
+<img src="https://img.staticbg.com/images/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg" alt=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino">
 
 Here is someone building a self-balancing robot.
 https://www.youtube.com/watch?v=K2erYf9mqpE&t=64s
