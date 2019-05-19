@@ -7,3 +7,7 @@ No luck getting my iPhone to recognize the Bluetooth module.
 I have some pictures at http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/
 
 An Arduino Uno can be swapped in for the generic Arduino that came with the robot.  I was hoping there'd be a Github repository for this robot but haven't found it yet.
+
+A closer look at the main board and it seems that the Rx and Tx from the Bluetooth module don't go anywhere.  
+![](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1752.JPG)
+http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1750.JPG
