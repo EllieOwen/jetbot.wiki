@@ -10,3 +10,5 @@ The drills where rated at 550 rpm.  The gearbox is two 45:9 ratio planetaries in
 
 I need to get some wheels mounted to these and get them attached to a chassis.  I'll upload some photos soon.
 
+I went to Harbor Freight and picked up there $20 18V 3/8" drill [Item 62872].  The label rates the speed at 900 rpm.  This gearbox had a 15:45 ratio in the first stage and 9:45 in the second stage which equals 1:15 overall.  All the gears were metal in this gearbox.  It also came with one 18V NiCd battery pack.
+
