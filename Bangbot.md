@@ -6,9 +6,6 @@ No luck getting my iPhone to recognize the Bluetooth module.
 
 I have some pictures at http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/
 
-An Arduino Uno can be swapped in for the generic Arduino that came with the robot.  I was hoping there'd be a Github repository for this robot but haven't found it yet.
+An Arduino Uno can be swapped in for the Minibalance duino that came with the robot.  I was hoping there'd be a Github repository for this robot but haven't found it yet. There is a forum in Chinese.
 
-A closer look at the main board and it seems that the Rx and Tx from the Bluetooth module don't go anywhere.  
-![](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1752.JPG)
-![Bluetooth Module](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1753.JPG)
-![another close-up of BT connection](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1754.JPG)
+The Minibalance duino has a Mega 328 P chip.
