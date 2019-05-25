@@ -9,3 +9,5 @@ I have some pictures at http://www.shadeshelterstoolbox.com/shade_shelters_toolb
 An Arduino Uno can be swapped in for the Minibalance duino that came with the robot.  I was hoping there'd be a Github repository for this robot but haven't found it yet. There is a forum in Chinese.
 
 The Minibalance duino has a Mega 328 P chip.
+I'll list out which pins go to the modules soon.
+![Minibalance duino and Arduino Uno](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1743.JPG)
