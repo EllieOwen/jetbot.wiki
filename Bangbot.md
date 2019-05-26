@@ -2,7 +2,7 @@ My first impressions of the self-balancing robot from BangGood is mixed.  It loo
 
 The Bluetooth module does pair with my Windows 10 PC but the Microsoft Universal Bluetooth Pad App doesn't seem to do anything.  The module first shows up on the pc as an unknown device.  Then after pairing it's name is BT04-A.  I've ordered a HC-06 Bluetooth module to see if that makes a difference.    
 
-No luck getting my iPhone to recognize the Bluetooth module.  
+No luck getting my iPhone to recognize the Bluetooth module.  After some research it seams that the HC-05 modules are not compatible with iOS.  Guess I need to find my old Android phone.  I'll order some HM-10 modules too which should pair with my iPhone.  
 
 I have some pictures at http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/
 
