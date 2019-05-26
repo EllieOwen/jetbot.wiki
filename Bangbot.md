@@ -11,3 +11,8 @@ An Arduino Uno can be swapped in for the Minibalance duino that came with the ro
 The Minibalance duino has a Mega 328 P chip.
 I'll list out which pins go to the modules soon.
 ![Minibalance duino and Arduino Uno](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1743.JPG)
+
+The IMU is a GY-521 with a [MPU-6050](https://playground.arduino.cc/Main/MPU-6050/) chip.
+One of the libraries in the Arduino IDE Library Manager is documented [GitHub](https://github.com/ElectronicCats/mpu6050).
+
+![GY-521](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/GY-521.JPG)
