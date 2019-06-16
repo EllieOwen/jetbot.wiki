@@ -2,3 +2,6 @@ I think this software is worth taking a look at.  [Husarion self balancing robot
 
 Also take a look as some of their robots and controller boards.  [Husarion](https://husarion.com/)
 
+I also cloned another repository that I'd like to try out on the Bangbot with the Arduino Uno.
+[arduino-self-balancing-robot](https://github.com/EllieOwen/arduino-self-balancing-robot)
+
