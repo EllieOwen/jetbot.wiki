@@ -7,3 +7,5 @@ I also cloned another repository that I'd like to try out on the Bangbot with th
 
 I think a Self learning neural network is worth looking at.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6302870/
+
+Here is a simulation of an inverted pendulum robot on Gazebo:  https://github.com/rbv188/Inverted-Pendulum-Simulation
