@@ -5,3 +5,4 @@ Also take a look as some of their robots and controller boards.  [Husarion](http
 I also cloned another repository that I'd like to try out on the Bangbot with the Arduino Uno.
 [arduino-self-balancing-robot](https://github.com/EllieOwen/arduino-self-balancing-robot)
 
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6302870/
