@@ -16,3 +16,13 @@ The IMU is a GY-521 with a [MPU-6050](https://playground.arduino.cc/Main/MPU-605
 One of the libraries in the Arduino IDE Library Manager is documented [GitHub](https://github.com/ElectronicCats/mpu6050).
 
 ![GY-521](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/GY-521.JPG)
+
+The wheels are 2-5/8" diameter.
+The CG of the robot is approximately 2-1/2" above the ground.
+I'll get an accurate weight asap.
+
+![Minibalance duino and Arduino Uno](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1725.JPG)
+
+![Minibalance duino and Arduino Uno](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1730.JPG)
+
+![Minibalance duino and Arduino Uno](http://www.shadeshelterstoolbox.com/shade_shelters_toolbox/bangbot/IMG_1727.JPG)
