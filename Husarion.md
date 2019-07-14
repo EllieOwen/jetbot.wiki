@@ -12,3 +12,4 @@ Here is a simulation of an inverted pendulum robot on Gazebo:  https://github.co
 
 A simulation in Python that could be a useful reference:
 https://github.com/rguyonneau/Self-Balancing-Robot-Python-Simulator
+This simulator is writen with OpenGL.GLUT which I've had no success installing on my computer.  I will try to convert this simulator to use the PyGame library.
